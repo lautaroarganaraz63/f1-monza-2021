@@ -1,6 +1,6 @@
 # 0.006 Seconds: A Telemetry Analysis of the 2021 Italian GP Qualifying
 
-> *"A small difference can change something bigger."*
+*"A small difference can change something bigger."*
 
 In the 2021 Formula 1 Italian Grand Prix qualifying session at Monza, 
 Lando Norris outqualified his McLaren teammate Daniel Ricciardo by just 
