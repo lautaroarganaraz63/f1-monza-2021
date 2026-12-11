@@ -36,7 +36,7 @@ in the world.
    ```
 2. On first run, FastF1 will download and cache session data automatically.
    This may take a few minutes depending on your connection.
-3. Open `F1_NOR_vs_RIC_Monza2021.ipynb` and run all cells in order.
+3. Open `F1_DR_Vs_LN_Monza2021.ipynb` and run all cells in order.
 
 ---
 
